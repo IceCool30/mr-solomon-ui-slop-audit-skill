@@ -1,5 +1,7 @@
 # Mr Solomon UI Slop Audit
 
+Apply this while building, from the first screen. Do not wait until the page is finished. Before marking any page done, run the UI slop audit on that page and remove anything that does not justify itself.
+
 Standalone skill containing the exact UI slop audit text provided by MR SOLOMON BUKIE on 2026-12-26.
 
 ## UI Slop Audit
