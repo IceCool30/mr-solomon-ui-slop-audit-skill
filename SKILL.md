@@ -1,6 +1,6 @@
 ---
 name: mr-solomon-ui-slop-audit
-description: Comprehensive UI slop audit for professional, production-grade web applications. Use to remove unnecessary text, visual noise and generic AI-generated design patterns, and to verify layout, typography, interactions and consistency.
+description: "ALWAYS LOAD AND APPLY on every UI, frontend, web, mobile, or page/component design, build, edit, or review task. Do not wait to be asked. Comprehensive UI slop audit for professional, production-grade web applications. Use to remove unnecessary text, visual noise and generic AI-generated design patterns, and to verify layout, typography, interactions and consistency."
 ---
 
 # Mr Solomon UI Slop Audit
@@ -198,3 +198,31 @@ The next time your AI-generated website looks unfinished, resist the temptation 
 Sometimes the best design improvement is deleting half of what your AI coding assistant generated.
 
 Bookmark this before asking AI to make your website look premium again.
+
+## Surface Modes and Reference Playbooks
+
+Choose the mode for the requested surface before auditing or editing, then open only the reference files the task needs.
+
+- **Persuade** (landing pages, marketing, pricing): [mode-persuade.md](./references/mode-persuade.md)
+- **Operate** (apps, dashboards, tools): [mode-operate.md](./references/mode-operate.md), [operate.md](./references/operate.md)
+- **Read** (docs, articles, guides): [mode-read.md](./references/mode-read.md)
+- **Experience** (portfolios, galleries, showcases): let the artifact lead and keep chrome minimal.
+
+### Native Platforms
+- iOS: [ios.md](./references/ios.md)
+- Android: [android.md](./references/android.md)
+- Native audit and adaptation: [audit.native.md](./references/audit.native.md), [adapt.native.md](./references/adapt.native.md)
+
+### Design Systems, Critique, and Hardening
+- Craft baseline before UI edits: [craft-floor.md](./references/craft-floor.md)
+- Capture `PRODUCT.md` and `DESIGN.md`: [init.md](./references/init.md), [document.md](./references/document.md)
+- Extract reusable tokens and components: [extract.md](./references/extract.md)
+- Technical audit and UX critique: [audit.md](./references/audit.md), [critique.md](./references/critique.md), [critique-rubric.md](./references/critique-rubric.md)
+- Edge cases, states, and errors: [harden.md](./references/harden.md)
+
+### Targeted Craft Passes
+- Polish, typography, layout, color: [polish.md](./references/polish.md), [typeset.md](./references/typeset.md), [layout.md](./references/layout.md), [colorize.md](./references/colorize.md)
+- Motion, restraint, bold direction: [animate.md](./references/animate.md), [quieter.md](./references/quieter.md), [bolder.md](./references/bolder.md)
+- Onboarding and data views: [onboard.md](./references/onboard.md), [visualize.md](./references/visualize.md)
+
+Note: The reference playbooks come from `pbakaus/impeccable` without its CLI scripts, font index, or live-browser bundle. When a playbook mentions `scripts/impeccable`, `new-work.md`, `live.md`, or `degraded/motion-reviewer.md`, inspect the project files and rendered screens directly, or load the standalone `impeccable` skill.
